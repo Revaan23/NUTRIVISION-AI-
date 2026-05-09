@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Diet Plans</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-badge">NT</div><div><h1>NutriVision</h1><p class="subtle">Tracker</p></div></div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link" href="/analyze"><span class="nav-icon">◫</span><span>Food Analysis</span></a>
+          <a class="nav-link active" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+          <a class="nav-link" href="/profile"><span class="nav-icon">◍</span><span>Profile</span></a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search plan or nutrition goal" /></div>
+          <label class="role-switch"><span>Current user</span><select id="user-select"></select></label>
+          <div class="avatar-card"><div class="avatar" id="topbar-avatar">NT</div><div><strong id="topbar-name">NutriVision User</strong><div class="subtle" id="topbar-role">Goal</div></div></div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head">
+              <div class="page-title">
+                <p class="eyebrow">Smart Recommendations</p>
+                <h2>Goal-based meal planning for daily nutrition tracking</h2>
+                <p class="subtle">These plans are built for normal users first. Patient and disease-specific plans are saved as the next project extension.</p>
+              </div>
+              <span class="pill">Current scope</span>
+            </div>
+            <div class="stats-grid" id="plan-summary"></div>
+          </article>
+
+          <article class="card glass">
+            <div class="section-head"><div><p class="eyebrow">Future Extension</p><h3>Patient system later</h3></div></div>
+            <div class="stack" id="extension-list"></div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Plan Library</p><h3>Current user plans</h3></div></div>
+            <div class="stack" id="plans-list"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">AI Suggestions</p><h3>Practical food tips</h3></div></div>
+            <div class="stack" id="tips-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/plans.js"></script>
+  </body>
+</html>

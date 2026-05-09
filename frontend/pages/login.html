@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Login</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="auth-shell">
+      <section class="auth-card auth-hero">
+        <p class="eyebrow">NutriVision Tracker</p>
+        <h1>AI-powered nutrition tracking for daily life</h1>
+        <p class="subtle">Log meals, analyze calories and macros, track goals, and get smart recommendations with a cleaner workflow.</p>
+        <div class="stack">
+          <div class="list-card"><strong>Image, voice, barcode, manual</strong><div class="subtle">Multiple ways to log food without repetitive typing.</div></div>
+          <div class="list-card"><strong>Interactive dashboard</strong><div class="subtle">Calories, macros, steps, hydration, trends, and AI coach in one place.</div></div>
+          <div class="list-card"><strong>Future-ready extension</strong><div class="subtle">The patient and disease-based module can be built as the next phase.</div></div>
+        </div>
+      </section>
+
+      <section class="auth-card">
+        <div class="mode-switch">
+          <button class="mode-switch-btn active" id="show-login" type="button">Login</button>
+          <button class="mode-switch-btn" id="show-register" type="button">Register</button>
+        </div>
+
+        <form id="login-form" class="stack auth-form">
+          <div class="page-title">
+            <h2>Welcome back</h2>
+            <p class="subtle">Use the demo account or your registered account to enter the app.</p>
+          </div>
+          <label class="form-card">
+            <span class="subtle">Email</span>
+            <input type="email" id="login-email" value="user@nutrivision.app" />
+          </label>
+          <label class="form-card">
+            <span class="subtle">Password</span>
+            <input type="password" id="login-password" value="user123" />
+          </label>
+          <button class="button" type="submit">Login</button>
+          <div class="subtle" id="login-message">Demo users: `user@nutrivision.app` / `user123`, `nila@nutrivision.app` / `nila123`</div>
+        </form>
+
+        <form id="register-form" class="stack auth-form view-hidden">
+          <div class="page-title">
+            <h2>Create account</h2>
+            <p class="subtle">Start with normal user tracking first, then extend the product later.</p>
+          </div>
+          <label class="form-card">
+            <span class="subtle">Full name</span>
+            <input type="text" id="register-name" value="New User" />
+          </label>
+          <div class="dual-grid">
+            <label class="form-card">
+              <span class="subtle">Email</span>
+              <input type="email" id="register-email" value="newuser@nutrivision.app" />
+            </label>
+            <label class="form-card">
+              <span class="subtle">Password</span>
+              <input type="password" id="register-password" value="newpass123" />
+            </label>
+          </div>
+          <div class="dual-grid">
+            <label class="form-card">
+              <span class="subtle">Age</span>
+              <input type="number" id="register-age" value="23" />
+            </label>
+            <label class="form-card">
+              <span class="subtle">Weight (kg)</span>
+              <input type="number" id="register-weight" value="68" />
+            </label>
+          </div>
+          <div class="dual-grid">
+            <label class="form-card">
+              <span class="subtle">Height (cm)</span>
+              <input type="number" id="register-height" value="170" />
+            </label>
+            <label class="form-card">
+              <span class="subtle">Goal</span>
+              <select id="register-goal">
+                <option value="weight_loss">Weight loss</option>
+                <option value="maintenance">Maintenance</option>
+                <option value="muscle_gain">Muscle gain</option>
+              </select>
+            </label>
+          </div>
+          <button class="button" type="submit">Create account</button>
+          <div class="subtle" id="register-message"></div>
+        </form>
+      </section>
+    </div>
+    <script type="module" src="/assets/scripts/login.js"></script>
+  </body>
+</html>

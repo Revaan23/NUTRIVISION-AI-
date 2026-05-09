@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Care</title>
+    <link rel="stylesheet" href="/assets/styles/app-v2.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <p class="eyebrow">AI Diet Intelligence</p>
+          <h1>NutriVision Care</h1>
+          <p class="muted">Clinical diet monitoring, smart nutrition analysis, and meal interventions for Indian food workflows.</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="topbar-chip">Daily + Hospital Nutrition Monitoring</div>
+          <label class="inline-select">
+            <span>Active role</span>
+            <select id="user-select"></select>
+          </label>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="hero card glow">
+          <div class="hero-copy">
+            <p class="eyebrow">Built for Indian meals and hospital diets</p>
+            <h2>Recognize food, analyze nutrients, and monitor patient-safe meals in real time.</h2>
+            <p class="muted">
+              Upload a meal image, review AI-detected foods, and instantly check calories, macros, and clinical compliance.
+            </p>
+            <div class="hero-stats" id="activity-stats"></div>
+          </div>
+          <div class="hero-panel">
+            <div class="metric-ring">
+              <span id="hero-score">92%</span>
+              <small>system confidence</small>
+            </div>
+            <div class="mini-grid">
+              <article>
+                <strong id="active-role-name">Dietitian workspace</strong>
+                <span id="active-role-goal">Monitor compliance and tune meal plans</span>
+              </article>
+              <article>
+                <strong>Current shift focus</strong>
+                <span id="current-focus">Patient diet compliance</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace">
+          <article class="card form-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Meal Analysis</p>
+                <h3>Smart scan and intervention workflow</h3>
+              </div>
+              <div class="mode-toggle">
+                <button class="mode-btn active" data-mode="general">General</button>
+                <button class="mode-btn" data-mode="hospital">Hospital</button>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <label>
+                <span>Meal time</span>
+                <select id="meal-type">
+                  <option value="breakfast">Breakfast</option>
+                  <option value="lunch" selected>Lunch</option>
+                  <option value="snack">Snack</option>
+                  <option value="dinner">Dinner</option>
+                </select>
+              </label>
+
+              <label id="patient-wrapper" class="hidden">
+                <span>Patient profile</span>
+                <select id="patient-select"></select>
+              </label>
+            </div>
+
+            <label class="dropzone" for="meal-image">
+              <input id="meal-image" type="file" accept="image/*" />
+              <strong>Drop or choose a meal image</strong>
+              <span id="file-name">No image selected yet</span>
+              <small>Tip: filenames like `khichdi-lunch.jpg` or `fruit-bowl.jpeg` improve demo recognition automatically.</small>
+            </label>
+
+            <div>
+              <div class="picker-header">
+                <span>Assisted food selection</span>
+                <small>Use these when the meal has multiple dishes.</small>
+              </div>
+              <div class="food-chips" id="food-chips"></div>
+            </div>
+
+            <button class="primary-btn" id="analyze-btn">Analyze meal</button>
+          </article>
+
+          <article class="card results-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Results</p>
+                <h3>Nutrition and compliance output</h3>
+              </div>
+              <div class="status-pill" id="status-pill">Ready</div>
+            </div>
+
+            <div class="results-grid">
+              <section>
+                <h4>Detected foods</h4>
+                <div id="detected-foods" class="stack-list"></div>
+              </section>
+              <section>
+                <h4>Macro snapshot</h4>
+                <div id="macro-grid" class="macro-grid"></div>
+              </section>
+            </div>
+
+            <section>
+              <h4>Recognition confidence</h4>
+              <div id="detection-confidence" class="stack-list compact"></div>
+            </section>
+
+            <section class="compliance-box">
+              <div class="compliance-header">
+                <div>
+                  <p class="eyebrow">Clinical check</p>
+                  <h4 id="compliance-title">Awaiting analysis</h4>
+                </div>
+                <div class="score-badge" id="compliance-score">--</div>
+              </div>
+              <div id="alerts" class="stack-list compact"></div>
+              <div id="recommendations" class="stack-list compact"></div>
+            </section>
+
+            <section>
+              <h4>Swap suggestions</h4>
+              <div id="substitutions" class="stack-list compact"></div>
+            </section>
+
+            <section>
+              <h4>Decision timeline</h4>
+              <div id="timeline" class="timeline"></div>
+            </section>
+          </article>
+        </section>
+
+        <section class="dashboard">
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Operations</p>
+                <h3>Today at a glance</h3>
+              </div>
+            </div>
+            <div id="trend-cards" class="trend-grid"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Feed</p>
+                <h3>Recent monitoring activity</h3>
+              </div>
+            </div>
+            <div id="event-feed" class="event-feed"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Insights</p>
+                <h3>AI interpretation</h3>
+              </div>
+            </div>
+            <div id="insights-panel" class="stack-list"></div>
+          </article>
+        </section>
+
+        <section class="dashboard dashboard-wide">
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Patients</p>
+                <h3>Active patient board</h3>
+              </div>
+            </div>
+            <div id="patient-board" class="stack-list"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Prescriptions</p>
+                <h3>Diet plan library</h3>
+              </div>
+            </div>
+            <div id="diet-plan-board" class="stack-list"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">History</p>
+                <h3>Meal audit trail</h3>
+              </div>
+            </div>
+            <div id="meal-history" class="stack-list"></div>
+          </article>
+        </section>
+
+        <section class="dashboard dashboard-wide dashboard-short">
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Recommendations</p>
+                <h3>Recommended meal groups</h3>
+              </div>
+            </div>
+            <div id="recommendation-groups" class="stack-list"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Reports</p>
+                <h3>Operational report snapshot</h3>
+              </div>
+            </div>
+            <div id="report-summary" class="stack-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/assets/scripts/app-v2.js" type="module"></script>
+  </body>
+  </html>

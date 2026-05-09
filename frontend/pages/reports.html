@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Reports</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-badge">NT</div><div><h1>NutriVision</h1><p class="subtle">Tracker</p></div></div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link" href="/analyze"><span class="nav-icon">◫</span><span>Food Analysis</span></a>
+          <a class="nav-link" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link active" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+          <a class="nav-link" href="/profile"><span class="nav-icon">◍</span><span>Profile</span></a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search reports, summaries, or history" /></div>
+          <label class="role-switch"><span>Current user</span><select id="user-select"></select></label>
+          <div class="avatar-card"><div class="avatar" id="topbar-avatar">NT</div><div><strong id="topbar-name">NutriVision User</strong><div class="subtle" id="topbar-role">Goal</div></div></div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head">
+              <div class="page-title">
+                <p class="eyebrow">Reports & Analytics</p>
+                <h2>Daily summaries, meal history, and progress tracking</h2>
+                <p class="subtle">Use this screen to present weekly progress, trends, and the current personalized plan.</p>
+              </div>
+              <span class="pill">Trend view</span>
+            </div>
+            <div class="stats-grid" id="report-cards"></div>
+          </article>
+          <article class="card mini-chart">
+            <div class="section-head"><div><p class="eyebrow">Progress</p><h3>Weight and steps trend</h3></div></div>
+            <svg class="line-chart" id="reports-chart"></svg>
+            <div class="chart-legend">
+              <span><i class="legend-dot legend-blue"></i>Weight</span>
+              <span><i class="legend-dot legend-teal"></i>Steps</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Meal History</p><h3>Recent logs</h3></div></div>
+            <div class="stack" id="history-list"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Current Plan</p><h3>Goal-based guidance</h3></div></div>
+            <div class="stack" id="plan-card"></div>
+          </article>
+        </section>
+
+        <section class="triple-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Weekly Report</p><h3>Target adherence</h3></div></div>
+            <div class="stack" id="weekly-summary"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Progress Insights</p><h3>Best and worst days</h3></div></div>
+            <div class="stack" id="progress-summary"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Hydration Trend</p><h3>Water intake pattern</h3></div></div>
+            <div class="stack" id="hydration-summary"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/reports.js"></script>
+  </body>
+</html>

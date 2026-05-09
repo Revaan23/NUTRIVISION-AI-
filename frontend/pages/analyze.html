@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Food Analysis</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">NT</div>
+          <div><h1>NutriVision</h1><p class="subtle">Tracker</p></div>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link active" href="/analyze"><span class="nav-icon">◫</span><span>Food Analysis</span></a>
+          <a class="nav-link" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+          <a class="nav-link" href="/profile"><span class="nav-icon">◍</span><span>Profile</span></a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search food items, barcodes, or meal ideas" /></div>
+          <label class="role-switch"><span>Current user</span><select id="user-select"></select></label>
+          <div class="avatar-card"><div class="avatar" id="topbar-avatar">NT</div><div><strong id="topbar-name">NutriVision User</strong><div class="subtle" id="topbar-role">Goal</div></div></div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head">
+              <div class="page-title">
+                <p class="eyebrow">Food Tracking Module</p>
+                <h2>Log meals using image, voice, barcode, or manual entry</h2>
+                <p class="subtle">This screen matches your architecture: user input, processing, nutrition analysis, and feedback.</p>
+              </div>
+              <span class="pill" id="analysis-status">Ready</span>
+            </div>
+            <div class="stack">
+              <div class="dual-grid">
+                <label class="form-card">
+                  <span class="subtle">Meal type</span>
+                  <select id="meal-type">
+                    <option value="breakfast">Breakfast</option>
+                    <option value="lunch" selected>Lunch</option>
+                    <option value="snack">Snack</option>
+                    <option value="dinner">Dinner</option>
+                  </select>
+                </label>
+                <label class="form-card">
+                  <span class="subtle">Image input</span>
+                  <input id="meal-image" type="file" accept="image/*" />
+                </label>
+              </div>
+              <div class="upload-box">
+                <strong id="file-name">No image selected yet</strong>
+                <div class="subtle">Use your local food images or choose meal chips below.</div>
+                <img id="image-preview" class="upload-preview view-hidden" alt="Selected meal preview" />
+              </div>
+              <div class="stack">
+                <div class="row"><strong>Food chips</strong><small class="subtle">Pick one or more detected dishes</small></div>
+                <div class="chips-grid" id="food-chips"></div>
+              </div>
+              <div class="dual-grid">
+                <label class="form-card">
+                  <span class="subtle">Manual entry</span>
+                  <input id="manual-input" type="text" placeholder="Example: roti dal salad" />
+                </label>
+                <button class="button secondary" id="manual-button" type="button">Manual log</button>
+              </div>
+              <div class="dual-grid">
+                <label class="form-card">
+                  <span class="subtle">Voice input text</span>
+                  <input id="voice-input" type="text" placeholder="Example: I ate oats porridge and fruit" />
+                </label>
+                <div class="mic-row">
+                  <button class="button secondary" id="voice-capture-button" type="button">Start mic</button>
+                  <button class="button secondary" id="voice-button" type="button">Voice parse</button>
+                </div>
+              </div>
+              <div class="dual-grid">
+                <label class="form-card">
+                  <span class="subtle">Barcode</span>
+                  <input id="barcode-input" type="text" placeholder="Try 8901234567890" />
+                </label>
+                <button class="button secondary" id="barcode-button" type="button">Barcode lookup</button>
+              </div>
+              <div class="row">
+                <a class="button secondary" href="/dashboard">Back</a>
+                <button class="button" id="analyze-button" type="button">Analyze meal</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card glass">
+            <div class="section-head"><div><p class="eyebrow">Processing</p><h3>Recognition and nutrition output</h3></div></div>
+            <div class="stack" id="detection-list"><div class="empty-note">Run any input method to see detected foods and reasoning.</div></div>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Nutrition</p><h3>Calculated totals</h3></div></div>
+            <div class="dual-grid" id="macro-grid"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Feedback</p><h3>Alerts and score</h3></div><span class="tag" id="score-tag">--</span></div>
+            <div class="stack" id="alerts-list"><div class="empty-note">Alerts and smart feedback will appear here.</div></div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Recommendations</p><h3>AI suggestions</h3></div></div>
+            <div class="stack" id="recommendations-list"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Workflow</p><h3>Processing steps</h3></div></div>
+            <div class="timeline" id="timeline-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/analyze.js"></script>
+  </body>
+</html>

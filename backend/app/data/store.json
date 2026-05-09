@@ -1,0 +1,2105 @@
+{
+  "schema_version": 2,
+  "users": [
+    {
+      "id": "user-01",
+      "name": "Aarav Sharma",
+      "email": "user@nutrivision.app",
+      "password": "user123",
+      "goal": "Lose weight safely while tracking Indian homemade meals"
+    },
+    {
+      "id": "user-02",
+      "name": "Nila Raj",
+      "email": "nila@nutrivision.app",
+      "password": "nila123",
+      "goal": "Maintain a balanced routine with better hydration and protein intake"
+    },
+    {
+      "id": "user-03",
+      "name": "Test User",
+      "email": "testuser@nutrivision.app",
+      "password": "test12345",
+      "goal": "Track food and build healthy habits"
+    },
+    {
+      "id": "user-04",
+      "name": "New User",
+      "email": "newuser@nutrivision.app",
+      "password": "newpass123",
+      "goal": "Track food and build healthy habits"
+    },
+    {
+      "id": "user-05",
+      "name": "revaan",
+      "email": "revaan.273@gmail.com",
+      "password": "revaan@2006",
+      "goal": "Track food and build healthy habits"
+    }
+  ],
+  "profiles": {
+    "user-01": {
+      "age": 24,
+      "weight": 74,
+      "height": 174,
+      "diet_type": "Mixed",
+      "activity_level": "moderate",
+      "goal_type": "weight_loss",
+      "medical_conditions": [
+        "mild insulin resistance"
+      ],
+      "daily_calorie_target": 2100,
+      "water_glasses": 7,
+      "steps": 8420,
+      "weight_history": [
+        78,
+        77.4,
+        76.8,
+        75.9,
+        75.1,
+        74.6,
+        74.0
+      ],
+      "steps_history": [
+        5100,
+        6200,
+        7500,
+        8000,
+        9200,
+        8700,
+        8420
+      ],
+      "sex": "Male",
+      "starting_weight": 78,
+      "target_weight": 68,
+      "hydration_target": 10,
+      "water_history": [
+        5,
+        6,
+        7,
+        8,
+        8,
+        7,
+        7
+      ]
+    },
+    "user-02": {
+      "age": 28,
+      "weight": 59,
+      "height": 163,
+      "diet_type": "Vegetarian",
+      "activity_level": "light",
+      "goal_type": "maintenance",
+      "medical_conditions": [],
+      "daily_calorie_target": 1850,
+      "water_glasses": 5,
+      "steps": 6120,
+      "weight_history": [
+        59.2,
+        59.0,
+        59.1,
+        58.8,
+        59.0,
+        58.9,
+        59.0
+      ],
+      "steps_history": [
+        4300,
+        4700,
+        5100,
+        5500,
+        6100,
+        6400,
+        6120
+      ],
+      "sex": "Female",
+      "starting_weight": 59.2,
+      "target_weight": 58,
+      "hydration_target": 8,
+      "water_history": [
+        4,
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ]
+    },
+    "user-03": {
+      "age": 25,
+      "weight": 65,
+      "height": 170,
+      "diet_type": "Mixed",
+      "activity_level": "light",
+      "goal_type": "maintenance",
+      "medical_conditions": [],
+      "daily_calorie_target": 2000,
+      "water_glasses": 0,
+      "steps": 0,
+      "weight_history": [
+        65
+      ],
+      "steps_history": [
+        0
+      ]
+    },
+    "user-04": {
+      "age": 23,
+      "weight": 68.0,
+      "height": 170.0,
+      "diet_type": "Mixed",
+      "activity_level": "light",
+      "goal_type": "weight_loss",
+      "medical_conditions": [],
+      "daily_calorie_target": 2000,
+      "water_glasses": 0,
+      "steps": 0,
+      "weight_history": [
+        68.0
+      ],
+      "steps_history": [
+        0
+      ]
+    },
+    "user-05": {
+      "age": 20,
+      "weight": 61.0,
+      "height": 161.0,
+      "diet_type": "Mixed",
+      "activity_level": "light",
+      "goal_type": "weight_loss",
+      "medical_conditions": [],
+      "daily_calorie_target": 2000,
+      "water_glasses": 0,
+      "steps": 0,
+      "weight_history": [
+        61.0
+      ],
+      "steps_history": [
+        0
+      ]
+    }
+  },
+  "diet_plans": [
+    {
+      "id": "plan-weight-loss",
+      "name": "Balanced Weight Loss Plan",
+      "goal_type": "weight_loss",
+      "summary": "Moderate calorie deficit with higher protein and steady fiber intake.",
+      "focus": [
+        "portion control",
+        "protein",
+        "fiber",
+        "hydration"
+      ],
+      "avoid": [
+        "deep fried snacks",
+        "late sugary desserts",
+        "sweetened drinks"
+      ]
+    },
+    {
+      "id": "plan-maintenance",
+      "name": "Daily Balance Plan",
+      "goal_type": "maintenance",
+      "summary": "Stable energy, balanced Indian meals, and consistent meal timing.",
+      "focus": [
+        "balanced carbs",
+        "healthy fats",
+        "meal timing"
+      ],
+      "avoid": [
+        "heavy skipping of meals",
+        "very high sodium foods"
+      ]
+    },
+    {
+      "id": "plan-muscle-gain",
+      "name": "Lean Muscle Gain Plan",
+      "goal_type": "muscle_gain",
+      "summary": "Higher protein meals with smart snacks and adequate total calories.",
+      "focus": [
+        "protein",
+        "post-workout meals",
+        "calorie adequacy"
+      ],
+      "avoid": [
+        "low-protein breakfasts",
+        "irregular intake"
+      ]
+    }
+  ],
+  "barcodes": {
+    "8901234567890": {
+      "name": "High Protein Yogurt Cup",
+      "nutrition": {
+        "calories": 145,
+        "protein": 12,
+        "carbs": 14,
+        "fat": 4,
+        "fiber": 1,
+        "sugar": 8,
+        "sodium": 88,
+        "potassium": 180
+      }
+    },
+    "8909988776655": {
+      "name": "Low Sodium Soup Pack",
+      "nutrition": {
+        "calories": 110,
+        "protein": 5,
+        "carbs": 16,
+        "fat": 2,
+        "fiber": 3,
+        "sugar": 4,
+        "sodium": 120,
+        "potassium": 210
+      }
+    }
+  },
+  "meals": [
+    {
+      "id": 62,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge"
+      ],
+      "nutrition": {
+        "calories": 190.0,
+        "protein": 7.0,
+        "carbs": 28.0,
+        "fat": 5.0,
+        "fiber": 5.0,
+        "sugar": 5.0,
+        "sodium": 130.0,
+        "potassium": 210.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:44:16"
+    },
+    {
+      "id": 61,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge"
+      ],
+      "nutrition": {
+        "calories": 190.0,
+        "protein": 7.0,
+        "carbs": 28.0,
+        "fat": 5.0,
+        "fiber": 5.0,
+        "sugar": 5.0,
+        "sodium": 130.0,
+        "potassium": 210.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:44:15"
+    },
+    {
+      "id": 60,
+      "user_id": "user-01",
+      "source": "assisted",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:31:36"
+    },
+    {
+      "id": 59,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:31:33"
+    },
+    {
+      "id": 58,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:31:32"
+    },
+    {
+      "id": 57,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge"
+      ],
+      "nutrition": {
+        "calories": 190.0,
+        "protein": 7.0,
+        "carbs": 28.0,
+        "fat": 5.0,
+        "fiber": 5.0,
+        "sugar": 5.0,
+        "sodium": 130.0,
+        "potassium": 210.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T20:31:29"
+    },
+    {
+      "id": 56,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "dinner",
+      "file_name": "",
+      "detected_foods": [
+        "Parotta"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 7.0,
+        "carbs": 42.0,
+        "fat": 14.0,
+        "fiber": 2.0,
+        "sugar": 2.0,
+        "sodium": 320.0,
+        "potassium": 150.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Parotta for better fiber balance."
+      ],
+      "created_at": "2026-04-28T19:21:00"
+    },
+    {
+      "id": 55,
+      "user_id": "user-05",
+      "source": "assisted",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Vegetable Pulao"
+      ],
+      "nutrition": {
+        "calories": 310.0,
+        "protein": 7.0,
+        "carbs": 49.0,
+        "fat": 9.0,
+        "fiber": 4.0,
+        "sugar": 4.0,
+        "sodium": 290.0,
+        "potassium": 250.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T19:17:56"
+    },
+    {
+      "id": 54,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "p.jpg",
+      "detected_foods": [
+        "Masala Dosa",
+        "Roti with Dal",
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 870.0,
+        "protein": 32.0,
+        "carbs": 124.0,
+        "fat": 25.0,
+        "fiber": 17.0,
+        "sugar": 10.0,
+        "sodium": 970.0,
+        "potassium": 910.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T18:49:21"
+    },
+    {
+      "id": 53,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "image-3982-1770195634.jpg",
+      "detected_foods": [
+        "Chicken Biryani",
+        "Vegetable Pulao",
+        "Curd Rice"
+      ],
+      "nutrition": {
+        "calories": 980.0,
+        "protein": 35.0,
+        "carbs": 131.0,
+        "fat": 33.0,
+        "fiber": 9.0,
+        "sugar": 11.0,
+        "sodium": 1050.0,
+        "potassium": 790.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance.",
+        "Add one vegetable side with Curd Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:35:46"
+    },
+    {
+      "id": 52,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Masala Dosa"
+      ],
+      "nutrition": {
+        "calories": 290.0,
+        "protein": 7.0,
+        "carbs": 38.0,
+        "fat": 11.0,
+        "fiber": 4.0,
+        "sugar": 3.0,
+        "sodium": 360.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T18:35:21"
+    },
+    {
+      "id": 51,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T18:34:46"
+    },
+    {
+      "id": 50,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:34:41"
+    },
+    {
+      "id": 49,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:34:27"
+    },
+    {
+      "id": 48,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:34:26"
+    },
+    {
+      "id": 47,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:34:24"
+    },
+    {
+      "id": 46,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:29:05"
+    },
+    {
+      "id": 45,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Chicken Biryani",
+        "Vegetable Pulao"
+      ],
+      "nutrition": {
+        "calories": 730.0,
+        "protein": 27.0,
+        "carbs": 97.0,
+        "fat": 25.0,
+        "fiber": 7.0,
+        "sugar": 7.0,
+        "sodium": 810.0,
+        "potassium": 580.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:21:57"
+    },
+    {
+      "id": 44,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Chicken Biryani",
+        "Vegetable Pulao"
+      ],
+      "nutrition": {
+        "calories": 730.0,
+        "protein": 27.0,
+        "carbs": 97.0,
+        "fat": 25.0,
+        "fiber": 7.0,
+        "sugar": 7.0,
+        "sodium": 810.0,
+        "potassium": 580.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:20:08"
+    },
+    {
+      "id": 43,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Vegetable Pulao",
+        "Curd Rice"
+      ],
+      "nutrition": {
+        "calories": 560.0,
+        "protein": 15.0,
+        "carbs": 83.0,
+        "fat": 17.0,
+        "fiber": 6.0,
+        "sugar": 8.0,
+        "sodium": 530.0,
+        "potassium": 460.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Curd Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:17:49"
+    },
+    {
+      "id": 42,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Chicken Biryani"
+      ],
+      "nutrition": {
+        "calories": 420.0,
+        "protein": 20.0,
+        "carbs": 48.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "sugar": 3.0,
+        "sodium": 520.0,
+        "potassium": 330.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Chicken Biryani for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:17:49"
+    },
+    {
+      "id": 41,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Grilled Fish with Rice",
+        "Vegetable Upma",
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 860.0,
+        "protein": 43.0,
+        "carbs": 108.0,
+        "fat": 24.0,
+        "fiber": 11.0,
+        "sugar": 8.0,
+        "sodium": 920.0,
+        "potassium": 840.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Grilled Fish with Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:14:07"
+    },
+    {
+      "id": 40,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Grilled Fish with Rice",
+        "Vegetable Upma",
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 860.0,
+        "protein": 43.0,
+        "carbs": 108.0,
+        "fat": 24.0,
+        "fiber": 11.0,
+        "sugar": 8.0,
+        "sodium": 920.0,
+        "potassium": 840.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Grilled Fish with Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-28T18:14:06"
+    },
+    {
+      "id": 39,
+      "user_id": "user-01",
+      "source": "assisted",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:16:35"
+    },
+    {
+      "id": 38,
+      "user_id": "user-01",
+      "source": "assisted",
+      "meal_type": "breakfast",
+      "file_name": "oats-porridge.jpg",
+      "detected_foods": [
+        "Oats Porridge"
+      ],
+      "nutrition": {
+        "calories": 190.0,
+        "protein": 7.0,
+        "carbs": 28.0,
+        "fat": 5.0,
+        "fiber": 5.0,
+        "sugar": 5.0,
+        "sodium": 130.0,
+        "potassium": 210.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:10:20"
+    },
+    {
+      "id": 37,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:09:11"
+    },
+    {
+      "id": 36,
+      "user_id": "user-01",
+      "source": "assisted",
+      "meal_type": "breakfast",
+      "file_name": "idli-sambar.jpg",
+      "detected_foods": [
+        "Idli with Sambar"
+      ],
+      "nutrition": {
+        "calories": 220.0,
+        "protein": 9.0,
+        "carbs": 34.0,
+        "fat": 5.0,
+        "fiber": 6.0,
+        "sugar": 4.0,
+        "sodium": 410.0,
+        "potassium": 240.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:07:48"
+    },
+    {
+      "id": 35,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "breakfast",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge",
+        "Fresh Fruit Bowl"
+      ],
+      "nutrition": {
+        "calories": 340.0,
+        "protein": 9.0,
+        "carbs": 62.0,
+        "fat": 6.0,
+        "fiber": 10.0,
+        "sugar": 27.0,
+        "sodium": 145.0,
+        "potassium": 540.0
+      },
+      "score": 83,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish.",
+        "Sugar is high for a single meal. Try pairing it with protein or fiber."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:07:48"
+    },
+    {
+      "id": 34,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal",
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 580.0,
+        "protein": 25.0,
+        "carbs": 86.0,
+        "fat": 14.0,
+        "fiber": 13.0,
+        "sugar": 7.0,
+        "sodium": 610.0,
+        "potassium": 650.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:07:48"
+    },
+    {
+      "id": 33,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "breakfast",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge",
+        "Fresh Fruit Bowl"
+      ],
+      "nutrition": {
+        "calories": 340.0,
+        "protein": 9.0,
+        "carbs": 62.0,
+        "fat": 6.0,
+        "fiber": 10.0,
+        "sugar": 27.0,
+        "sodium": 145.0,
+        "potassium": 540.0
+      },
+      "score": 83,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish.",
+        "Sugar is high for a single meal. Try pairing it with protein or fiber."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:01:21"
+    },
+    {
+      "id": 32,
+      "user_id": "user-01",
+      "source": "assisted",
+      "meal_type": "breakfast",
+      "file_name": "idli-sambar.jpg",
+      "detected_foods": [
+        "Idli with Sambar"
+      ],
+      "nutrition": {
+        "calories": 220.0,
+        "protein": 9.0,
+        "carbs": 34.0,
+        "fat": 5.0,
+        "fiber": 6.0,
+        "sugar": 4.0,
+        "sodium": 410.0,
+        "potassium": 240.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:00:19"
+    },
+    {
+      "id": 31,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "breakfast",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge"
+      ],
+      "nutrition": {
+        "calories": 190.0,
+        "protein": 7.0,
+        "carbs": 28.0,
+        "fat": 5.0,
+        "fiber": 5.0,
+        "sugar": 5.0,
+        "sodium": 130.0,
+        "potassium": 210.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:00:19"
+    },
+    {
+      "id": 30,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T17:00:19"
+    },
+    {
+      "id": 29,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "breakfast",
+      "file_name": "",
+      "detected_foods": [
+        "Oats Porridge",
+        "Fresh Fruit Bowl",
+        "Diabetic Salad Bowl"
+      ],
+      "nutrition": {
+        "calories": 520.0,
+        "protein": 17.0,
+        "carbs": 81.0,
+        "fat": 13.0,
+        "fiber": 19.0,
+        "sugar": 34.0,
+        "sodium": 325.0,
+        "potassium": 960.0
+      },
+      "score": 80,
+      "alerts": [
+        "Sugar is high for a single meal. Try pairing it with protein or fiber."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:58:38"
+    },
+    {
+      "id": 28,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Roti with Dal",
+        "Moong Dal Khichdi",
+        "Idli with Sambar"
+      ],
+      "nutrition": {
+        "calories": 800.0,
+        "protein": 34.0,
+        "carbs": 120.0,
+        "fat": 19.0,
+        "fiber": 19.0,
+        "sugar": 11.0,
+        "sodium": 1020.0,
+        "potassium": 890.0
+      },
+      "score": 100,
+      "alerts": [
+        "This meal is calorie-dense. A lighter dinner or snack may help balance the day."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:58:38"
+    },
+    {
+      "id": 27,
+      "user_id": "user-05",
+      "source": "image",
+      "meal_type": "snack",
+      "file_name": "",
+      "detected_foods": [
+        "Paneer Whole Wheat Wrap"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 18.0,
+        "carbs": 30.0,
+        "fat": 14.0,
+        "fiber": 6.0,
+        "sugar": 5.0,
+        "sodium": 430.0,
+        "potassium": 300.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:41:42"
+    },
+    {
+      "id": 26,
+      "user_id": "user-05",
+      "source": "image",
+      "meal_type": "snack",
+      "file_name": "",
+      "detected_foods": [
+        "Paneer Whole Wheat Wrap"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 18.0,
+        "carbs": 30.0,
+        "fat": 14.0,
+        "fiber": 6.0,
+        "sugar": 5.0,
+        "sodium": 430.0,
+        "potassium": 300.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:41:40"
+    },
+    {
+      "id": 25,
+      "user_id": "user-03",
+      "source": "image",
+      "meal_type": "snack",
+      "file_name": "",
+      "detected_foods": [
+        "Paneer Whole Wheat Wrap"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 18.0,
+        "carbs": 30.0,
+        "fat": 14.0,
+        "fiber": 6.0,
+        "sugar": 5.0,
+        "sodium": 430.0,
+        "potassium": 300.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:41:14"
+    },
+    {
+      "id": 24,
+      "user_id": "user-03",
+      "source": "image",
+      "meal_type": "dinner",
+      "file_name": "",
+      "detected_foods": [
+        "Grilled Fish with Rice"
+      ],
+      "nutrition": {
+        "calories": 360.0,
+        "protein": 26.0,
+        "carbs": 31.0,
+        "fat": 11.0,
+        "fiber": 2.0,
+        "sugar": 1.0,
+        "sodium": 290.0,
+        "potassium": 360.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Add one vegetable side with Grilled Fish with Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-28T16:38:31"
+    },
+    {
+      "id": 23,
+      "user_id": "user-05",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Fresh Fruit Bowl"
+      ],
+      "nutrition": {
+        "calories": 150.0,
+        "protein": 2.0,
+        "carbs": 34.0,
+        "fat": 1.0,
+        "fiber": 5.0,
+        "sugar": 22.0,
+        "sodium": 15.0,
+        "potassium": 330.0
+      },
+      "score": 84,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish.",
+        "Sugar is high for a single meal. Try pairing it with protein or fiber."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:35:13"
+    },
+    {
+      "id": 22,
+      "user_id": "user-05",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Idli with Sambar"
+      ],
+      "nutrition": {
+        "calories": 220.0,
+        "protein": 9.0,
+        "carbs": 34.0,
+        "fat": 5.0,
+        "fiber": 6.0,
+        "sugar": 4.0,
+        "sodium": 410.0,
+        "potassium": 240.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-28T16:34:50"
+    },
+    {
+      "id": 21,
+      "user_id": "user-04",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Paneer Whole Wheat Wrap"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 18.0,
+        "carbs": 30.0,
+        "fat": 14.0,
+        "fiber": 6.0,
+        "sugar": 5.0,
+        "sodium": 430.0,
+        "potassium": 300.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T15:53:14"
+    },
+    {
+      "id": 20,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "image-3982-1770195634.jpg",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:56:32"
+    },
+    {
+      "id": 19,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "image-3982-1770195634.jpg",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320.0,
+        "protein": 14.0,
+        "carbs": 46.0,
+        "fat": 8.0,
+        "fiber": 8.0,
+        "sugar": 4.0,
+        "sodium": 330.0,
+        "potassium": 390.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:56:31"
+    },
+    {
+      "id": 18,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "biriyani.jpg",
+      "detected_foods": [
+        "Paneer Whole Wheat Wrap"
+      ],
+      "nutrition": {
+        "calories": 330.0,
+        "protein": 18.0,
+        "carbs": 30.0,
+        "fat": 14.0,
+        "fiber": 6.0,
+        "sugar": 5.0,
+        "sodium": 430.0,
+        "potassium": 300.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:55:14"
+    },
+    {
+      "id": 17,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:52:27"
+    },
+    {
+      "id": 16,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:52:11"
+    },
+    {
+      "id": 15,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:52:07"
+    },
+    {
+      "id": 14,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Fresh Fruit Bowl"
+      ],
+      "nutrition": {
+        "calories": 150.0,
+        "protein": 2.0,
+        "carbs": 34.0,
+        "fat": 1.0,
+        "fiber": 5.0,
+        "sugar": 22.0,
+        "sodium": 15.0,
+        "potassium": 330.0
+      },
+      "score": 84,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish.",
+        "Sugar is high for a single meal. Try pairing it with protein or fiber."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:51:32"
+    },
+    {
+      "id": 13,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "breakfast",
+      "file_name": "idli-breakfast.jpg",
+      "detected_foods": [
+        "Idli with Sambar",
+        "Vegetable Upma"
+      ],
+      "nutrition": {
+        "calories": 460.0,
+        "protein": 15.0,
+        "carbs": 71.0,
+        "fat": 12.0,
+        "fiber": 10.0,
+        "sugar": 8.0,
+        "sodium": 760.0,
+        "potassium": 460.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T14:17:53"
+    },
+    {
+      "id": 12,
+      "user_id": "user-02",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:22:04"
+    },
+    {
+      "id": 11,
+      "user_id": "user-02",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:22:03"
+    },
+    {
+      "id": 10,
+      "user_id": "user-02",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:22:03"
+    },
+    {
+      "id": 9,
+      "user_id": "user-02",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:22:00"
+    },
+    {
+      "id": 8,
+      "user_id": "user-02",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "indian meal.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Start breakfast with protein and fiber to reduce random snacking later.",
+        "Focus on balanced portions and consistent meal timing more than aggressive restriction.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:21:33"
+    },
+    {
+      "id": 7,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Grilled Fish with Rice"
+      ],
+      "nutrition": {
+        "calories": 360.0,
+        "protein": 26.0,
+        "carbs": 31.0,
+        "fat": 11.0,
+        "fiber": 2.0,
+        "sugar": 1.0,
+        "sodium": 290.0,
+        "potassium": 360.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Add one vegetable side with Grilled Fish with Rice for better fiber balance."
+      ],
+      "created_at": "2026-04-27T13:20:37"
+    },
+    {
+      "id": 6,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:20:18"
+    },
+    {
+      "id": 5,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "breakfast",
+      "file_name": "idli-breakfast.jpg",
+      "detected_foods": [
+        "Idli with Sambar",
+        "Vegetable Upma"
+      ],
+      "nutrition": {
+        "calories": 460.0,
+        "protein": 15.0,
+        "carbs": 71.0,
+        "fat": 12.0,
+        "fiber": 10.0,
+        "sugar": 8.0,
+        "sodium": 760.0,
+        "potassium": 460.0
+      },
+      "score": 100,
+      "alerts": [],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T13:14:46"
+    },
+    {
+      "id": 4,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "lunch",
+      "file_name": "sample food.jpg",
+      "detected_foods": [
+        "Moong Dal Khichdi"
+      ],
+      "nutrition": {
+        "calories": 260.0,
+        "protein": 11.0,
+        "carbs": 40.0,
+        "fat": 6.0,
+        "fiber": 5.0,
+        "sugar": 3.0,
+        "sodium": 280.0,
+        "potassium": 260.0
+      },
+      "score": 100,
+      "alerts": [
+        "Protein is low for a main meal. Consider paneer, curd, dal, eggs, or fish."
+      ],
+      "recommendations": [
+        "Stay under your daily calorie target and prioritize higher-protein meals.",
+        "Choose homemade lunches with dal, roti, curd, and one vegetable side.",
+        "Current meal selection is already aligned with the active nutrition goals."
+      ],
+      "created_at": "2026-04-27T12:50:10"
+    },
+    {
+      "id": 1,
+      "user_id": "user-01",
+      "source": "image",
+      "meal_type": "breakfast",
+      "file_name": "idli-breakfast.jpg",
+      "detected_foods": [
+        "Idli with Sambar"
+      ],
+      "nutrition": {
+        "calories": 220,
+        "protein": 9,
+        "carbs": 34,
+        "fat": 5,
+        "fiber": 6,
+        "sugar": 4,
+        "sodium": 410,
+        "potassium": 240
+      },
+      "score": 84,
+      "alerts": [],
+      "recommendations": [
+        "Add curd or sprouts if you want a higher-protein breakfast."
+      ],
+      "created_at": "2026-04-27T08:15:00"
+    },
+    {
+      "id": 2,
+      "user_id": "user-01",
+      "source": "manual",
+      "meal_type": "lunch",
+      "file_name": "roti-dal-home.jpg",
+      "detected_foods": [
+        "Roti with Dal"
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": 14,
+        "carbs": 46,
+        "fat": 8,
+        "fiber": 8,
+        "sugar": 4,
+        "sodium": 330,
+        "potassium": 390
+      },
+      "score": 91,
+      "alerts": [],
+      "recommendations": [
+        "Strong lunch choice. Add salad for extra hydration and fiber."
+      ],
+      "created_at": "2026-04-27T13:05:00"
+    },
+    {
+      "id": 3,
+      "user_id": "user-01",
+      "source": "voice",
+      "meal_type": "snack",
+      "file_name": "fruit-bowl.jpeg",
+      "detected_foods": [
+        "Fresh Fruit Bowl"
+      ],
+      "nutrition": {
+        "calories": 150,
+        "protein": 2,
+        "carbs": 34,
+        "fat": 1,
+        "fiber": 5,
+        "sugar": 22,
+        "sodium": 15,
+        "potassium": 330
+      },
+      "score": 72,
+      "alerts": [
+        "This snack is naturally high in sugar."
+      ],
+      "recommendations": [
+        "Pair fruit with nuts or yogurt to improve satiety."
+      ],
+      "created_at": "2026-04-27T17:00:00"
+    }
+  ],
+  "next_meal_id": 63
+}

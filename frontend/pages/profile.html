@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Profile</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-badge">NT</div><div><h1>NutriVision</h1><p class="subtle">Tracker</p></div></div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link" href="/analyze"><span class="nav-icon">◫</span><span>Food Analysis</span></a>
+          <a class="nav-link" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+          <a class="nav-link active" href="/profile"><span class="nav-icon">◍</span><span>Profile</span></a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search goals, history, or profile info" /></div>
+          <label class="role-switch"><span>Current user</span><select id="user-select"></select></label>
+          <div class="avatar-card"><div class="avatar" id="topbar-avatar">NT</div><div><strong id="topbar-name">NutriVision User</strong><div class="subtle" id="topbar-role">Goal</div></div></div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head">
+              <div class="page-title">
+                <p class="eyebrow">User Profile & Personalization</p>
+                <h2>Onboarding, body metrics, and goal setup</h2>
+                <p class="subtle">This screen now mirrors the reference flow: entry profile, body metrics, and goal-driven calorie logic.</p>
+              </div>
+              <span class="pill">Personalized</span>
+            </div>
+            <div class="stats-grid" id="profile-highlights"></div>
+          </article>
+
+          <article class="card glass">
+            <div class="section-head"><div><p class="eyebrow">Medical Context</p><h3>Conditions and tracking logic</h3></div></div>
+            <div class="stack" id="medical-context"></div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Onboarding</p><h3>Identity and lifestyle</h3></div></div>
+            <div class="stack" id="onboarding-details"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Body Metrics</p><h3>BMI, TDEE, and energy baseline</h3></div></div>
+            <div class="stack" id="body-metric-cards"></div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Goal Setup</p><h3>Weight target and calorie strategy</h3></div></div>
+            <div class="stack" id="goal-setup"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Future Scope</p><h3>Patient & disease-based extension</h3></div></div>
+            <div class="stack" id="extension-scope"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/profile.js"></script>
+  </body>
+</html>

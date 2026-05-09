@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Care • Patients</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-badge">NC</div><div><h1>NutriVision</h1><p class="subtle">Clinical Nutrition OS</p></div></div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link" href="/analyze"><span class="nav-icon">◫</span><span>Meal Analysis</span></a>
+          <a class="nav-link active" href="/patients"><span class="nav-icon">♡</span><span>Patients</span></a>
+          <a class="nav-link" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+        </nav>
+        <div class="sidebar-footer"><a class="nav-link" href="/dashboard"><span class="nav-icon">⚙</span><span>Settings</span></a></div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search patient name or clinical condition" /></div>
+          <label class="role-switch"><span>Active role</span><select id="user-select"></select></label>
+          <div class="avatar-card"><div class="avatar" id="topbar-avatar">NC</div><div><strong id="topbar-name">NutriVision User</strong><div class="subtle" id="topbar-role">Role</div></div></div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head"><div class="page-title"><p class="eyebrow">Patient Hub</p><h2>Clinical diet monitoring by ward and condition</h2><p class="subtle">Track restrictions, nutrition targets, meal history, and follow-up priorities.</p></div><a class="button secondary" href="/analyze">Open scan flow</a></div>
+            <div class="stats-grid" id="patient-summary"></div>
+          </article>
+          <article class="card mini-chart">
+            <div class="section-head"><div><p class="eyebrow">Condition Mix</p><h3>Patient coverage</h3></div></div>
+            <svg class="line-chart" id="patients-chart"></svg>
+            <div class="chart-legend"><span><i class="legend-dot legend-teal"></i>Patients</span><span><i class="legend-dot legend-blue"></i>Meal attention</span></div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Registry</p><h3>Active patients</h3></div></div>
+            <div class="stack" id="patients-list"></div>
+          </article>
+          <article class="card">
+            <div class="section-head"><div><p class="eyebrow">Recent Meals</p><h3>Latest patient-linked scans</h3></div></div>
+            <div class="stack" id="patient-history"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/patients.js"></script>
+  </body>
+  </html>

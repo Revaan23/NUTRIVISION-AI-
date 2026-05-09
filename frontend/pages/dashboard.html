@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriVision Tracker - Dashboard</title>
+    <link rel="stylesheet" href="/assets/styles/shell.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">NT</div>
+          <div>
+            <h1>NutriVision</h1>
+            <p class="subtle">Tracker</p>
+          </div>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link active" href="/dashboard"><span class="nav-icon">⌂</span><span>Dashboard</span></a>
+          <a class="nav-link" href="/analyze"><span class="nav-icon">◫</span><span>Food Analysis</span></a>
+          <a class="nav-link" href="/plans"><span class="nav-icon">☰</span><span>Diet Plans</span></a>
+          <a class="nav-link" href="/reports"><span class="nav-icon">◌</span><span>Reports</span></a>
+          <a class="nav-link" href="/profile"><span class="nav-icon">◍</span><span>Profile</span></a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search"><input type="text" placeholder="Search meals, foods, nutrition tips" /></div>
+          <label class="role-switch">
+            <span>Current user</span>
+            <select id="user-select"></select>
+          </label>
+          <div class="avatar-card">
+            <div class="avatar" id="topbar-avatar">NT</div>
+            <div>
+              <strong id="topbar-name">NutriVision User</strong>
+              <div class="subtle" id="topbar-role">Goal</div>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="card feature-hero">
+            <div class="section-head">
+              <div class="page-title">
+                <p class="eyebrow">Daily Dashboard</p>
+                <h2 id="welcome-title">Track food smarter with AI-powered nutrition feedback</h2>
+                <p class="subtle" id="welcome-subtitle">Your dashboard combines calories, macros, steps, hydration, and smart suggestions in one clear place.</p>
+              </div>
+              <a class="button" href="/analyze">Analyze a meal</a>
+            </div>
+            <div class="stats-grid" id="summary-cards"></div>
+          </article>
+
+          <article class="card glass">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Daily Focus</p>
+                <h3>AI suggestions for today</h3>
+              </div>
+              <span class="pill">Personalized</span>
+            </div>
+            <div class="stack" id="daily-focus"></div>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Macro Tracking</p>
+                <h3>Progress toward daily balance</h3>
+              </div>
+            </div>
+            <div class="triple-grid" id="macro-cards"></div>
+          </article>
+
+          <article class="card mini-chart">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Activity Trend</p>
+                <h3>Weight and steps</h3>
+              </div>
+              <span class="pill">7 days</span>
+            </div>
+            <svg class="line-chart" id="progress-chart"></svg>
+            <div class="chart-legend">
+              <span><i class="legend-dot legend-blue"></i>Weight</span>
+              <span><i class="legend-dot legend-teal"></i>Steps</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Daily Balance</p>
+                <h3>Calorie ring and hydration</h3>
+              </div>
+            </div>
+            <div class="dual-grid">
+              <div class="value-box" id="calorie-ring-card"></div>
+              <div class="value-box" id="hydration-card"></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Meal Log</p>
+                <h3>Breakfast, lunch, snack, dinner</h3>
+              </div>
+            </div>
+            <div class="stack" id="meal-breakdown"></div>
+          </article>
+        </section>
+
+        <section class="triple-grid">
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Meal History</p>
+                <h3>Recent meals</h3>
+              </div>
+            </div>
+            <div class="stack" id="recent-meals"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Alerts</p>
+                <h3>Real-time nutrition reminders</h3>
+              </div>
+            </div>
+            <div class="stack" id="alerts-list"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">AI Coach</p>
+                <h3>Ask about food choices</h3>
+              </div>
+            </div>
+            <div class="stack">
+              <label class="form-card">
+                <span class="subtle">Ask something</span>
+                <input id="chat-input" type="text" value="What should I eat today?" />
+              </label>
+              <button class="button" id="chat-button" type="button">Ask AI coach</button>
+              <div class="list-card">
+                <strong>Response</strong>
+                <div class="subtle" id="chat-reply">Your nutrition answer will appear here.</div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="dual-grid">
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Body Metrics</p>
+                <h3>BMI, TDEE, and goal setup</h3>
+              </div>
+            </div>
+            <div class="stats-grid" id="body-metrics"></div>
+          </article>
+
+          <article class="card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Progress Insights</p>
+                <h3>Goal-focused daily guidance</h3>
+              </div>
+            </div>
+            <div class="stack" id="progress-insights"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/assets/scripts/dashboard.js"></script>
+  </body>
+</html>
